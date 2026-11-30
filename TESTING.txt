@@ -1,0 +1,45 @@
+LOCAL QA — ANIMATION REFINEMENTS
+
+Changed:
+- Dot panels now animate gently at rest, ease around the pointer, and settle back.
+- Dot contrast matches the supplied close-up more closely; canvas backing supports retina screens.
+- Offscreen dot fields and hidden browser tabs stop animating.
+- Navigation expands/collapses smoothly and handles interrupted toggles.
+- Escape closes navigation and returns focus to its toggle.
+- Mobile service rows now collapse when tapped a second time.
+- FAQs animate their measured height, including rapid repeated toggles.
+- Project modals have an accessible title and lock background scrolling.
+- Added subtle card, button, social-link, and service-thumbnail hover feedback.
+- Expanded navigation scrolls within short landscape screens.
+
+Browser checks completed:
+- Desktop 1440px, tablet 810px, phones 390px and 320px: no horizontal overflow.
+- Landscape 640 x 360: menu remains inside the viewport and scrolls.
+- Repeated menu open/close, Escape and focus return.
+- Repeated FAQ open/close: no stuck height or clipped expanded text.
+- Phone service collapse and re-open: visual state and accessibility attributes agree.
+- Project details: title, focus, Escape close, body scroll lock/release.
+- Blank contact form focuses name; invalid email is blocked. No email was sent.
+- Local assets, PDF resume, anchors, duplicate IDs, and JavaScript syntax pass.
+
+Reduced-motion behavior was reviewed in code; the browser's OS preference was
+not changed during testing. Contact still opens an email draft, with no backend.
+The supplied portrait is connected; project visuals remain illustrative.
+No ChatGPT hosting or remote deployment was updated.
+
+MANUAL QA CONTENT UPDATE
+- Heading: QA Manual & Automation Engineer.
+- Manual iOS testing leads services, tools, intro and experience.
+- Recent iOS project details reflect the supplied resume (Feb 2026 onward).
+- Desktop 1440px, tablet 810px and phone 320px verified without horizontal overflow.
+- iOS project dialog and JavaScript syntax verified.
+
+PORTRAIT UPDATE
+- Connected assets/kriti-verma.jpg to the hero frame and navigation avatar.
+- Verified image loading and cover crop at desktop and 390px phone widths.
+
+CONCISE TITLE AND ORIGINAL PHOTO
+- Main heading, portrait subtitle and page title now use QA Engineer.
+- Manual testing emphasis remains in the supporting content.
+- Replaced the portrait with the supplied 2256 x 4000 original; CSS crops it without altering the file.
+- Verified desktop and 320px phone layout, image loading and absence of horizontal overflow.

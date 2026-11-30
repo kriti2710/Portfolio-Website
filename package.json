@@ -1,0 +1,9 @@
+{
+  "name": "kriti-verma-portfolio-local",
+  "private": true,
+  "version": "1.1.0",
+  "description": "Kriti Verma's portfolio — localhost development only",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist"
+  }
+}
