@@ -43,3 +43,7 @@ CONCISE TITLE AND ORIGINAL PHOTO
 - Manual testing emphasis remains in the supporting content.
 - Replaced the portrait with the supplied 2256 x 4000 original; CSS crops it without altering the file.
 - Verified desktop and 320px phone layout, image loading and absence of horizontal overflow.
+
+TITLE SCOPE CORRECTION
+Only the main hero heading and title below the photo say QA Engineer.
+The full QA Manual & Automation Engineer wording is restored in the introduction, FAQ, page title and description. Manual testing content and the high-resolution portrait are preserved.
